@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
-@FeignClient(name = "usuarios-ms", url = "http://localhost:8085/api/usuarios")
+@FeignClient(name = "usuarios-ms", url = "${ms.usuarios.url}")
 public interface AutentiUserClient {
 
     // Para validar que el usuario contenga un nombre y contraseña
